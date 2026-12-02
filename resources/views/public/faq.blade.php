@@ -1,8 +1,8 @@
 @extends('layouts.public')
 
-@section('title', 'Courier & Shipping FAQs | OneStall Cargo Help Center')
-@section('meta_description', 'Answers to frequently asked questions about OneStall Cargo shipping rates, COD remittance cycles, courier partner integrations, NDR resolution, and franchise setup.')
-@section('meta_keywords', 'Courier Service FAQs India, Shipping Queries, COD Remittance Process, NDR Management FAQs, E-commerce Logistics Help')
+@section('title', 'Shipping & Logistics FAQs | OneStall Cargo Help Center')
+@section('meta_description', 'Answers to frequently asked questions about OneStall Cargo shipping rates, COD remittance cycles, doorstep pickup, NDR resolution, and franchise hub setup.')
+@section('meta_keywords', 'eCommerce Shipping FAQs India, Logistics Queries, COD Remittance Process, NDR Management FAQs, OneStall Cargo Help')
 
 @section('breadcrumbs')
     <span class="text-gray-400">/</span>
@@ -30,7 +30,7 @@
             Frequently Asked <span class="text-brand-red">Questions</span>
         </h1>
         <p class="text-sm text-gray-600 mb-6 font-medium max-w-xl mx-auto">
-            Everything you need to know about rates, courier partners, COD remittance, NDR, and store integrations.
+            Everything you need to know about shipping rates, doorstep pickups, COD remittance, NDR, and store integrations.
         </p>
 
         <!-- Search Bar -->

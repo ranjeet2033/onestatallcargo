@@ -1,8 +1,43 @@
 @extends('layouts.public')
 
-@section('title', 'Courier Service in India | OneStall Cargo Logistics')
-@section('meta_description', 'Reliable courier service in India for eCommerce and B2B brands. Deliver to 29,000+ pin codes with 15+ top couriers, automated NDR, and 1-2 day COD remittance.')
-@section('meta_keywords', 'Courier Service in India, Shipping Company in India, E-commerce Shipping Solutions, Tech-Enabled Courier and Logistics, Express Courier India')
+@section('title', 'eCommerce Shipping & Logistics in India | OneStall Cargo')
+@section('meta_description', 'OneStall Cargo is a technology-driven eCommerce shipping and logistics platform operated by ANYURVA AYURVEDA PRIVATE LIMITED. Deliver across 29,000+ PIN codes with B2C shipping, B2B cargo, international freight, and hyperlocal logistics.')
+@section('meta_keywords', 'eCommerce Shipping India, eCommerce Logistics Platform, B2C Parcel Delivery, B2B Cargo Services, International Freight, Hyperlocal Shipping, OneStall Cargo')
+
+@php
+    $homeFaqs = [
+        [
+            'q' => 'What is OneStall Cargo?',
+            'a' => 'OneStall Cargo is a technology-driven eCommerce shipping and logistics platform operated by ANYURVA AYURVEDA PRIVATE LIMITED, empowering online sellers, D2C brands, retailers, and businesses across 29,000+ PIN codes in India.'
+        ],
+        [
+            'q' => 'What shipping services does OneStall Cargo provide?',
+            'a' => 'OneStall Cargo provides B2C eCommerce deliveries, B2B bulk cargo and freight (LTL/FTL), international air freight to 220+ countries, and hyperlocal same-day delivery, along with automated NDR management and 1-2 day COD remittance.'
+        ],
+        [
+            'q' => 'How many PIN codes are covered by OneStall Cargo in India?',
+            'a' => 'OneStall Cargo covers 29,000+ PIN codes across all 28 states and 8 union territories of India, serving metro hubs, Tier-2/3 cities, and remote delivery zones.'
+        ],
+        [
+            'q' => 'How fast does OneStall Cargo remit Cash on Delivery (COD) payments?',
+            'a' => 'OneStall Cargo settles Cash on Delivery (COD) collections within a 1-2 business day remittance cycle directly to verified seller bank accounts.'
+        ],
+    ];
+@endphp
+
+@section('schema_json')
+<script type="application/ld+json">
+{!! json_encode(seo()->speakableWebPageSchema(
+    'eCommerce Shipping & Logistics in India | OneStall Cargo',
+    'OneStall Cargo is a technology-driven eCommerce shipping and logistics platform operated by ANYURVA AYURVEDA PRIVATE LIMITED, serving 29,000+ PIN codes across India.',
+    'https://onestallcargo.com',
+    ['h1', '#home-overview-copy', '#home-faq']
+), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+<script type="application/ld+json">
+{!! json_encode(seo()->faqSchema($homeFaqs), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+@endsection
 
 @section('content')
 <!-- 1. Hero Section -->
@@ -14,12 +49,24 @@
         <!-- Left Side -->
         <div class="w-full lg:w-1/2 flex flex-col justify-center text-center lg:text-left lg:pr-8">
             <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-4">
-                <span class="text-brand-navy block mb-1">Courier Service in India &amp; eCommerce Shipping</span>
-                <span class="text-brand-red">Built for Business Growth &amp; Scale</span>
+                <span class="text-brand-navy block mb-1.5">eCommerce Shipping &amp; Logistics in India</span>
+                <span class="text-brand-red text-2xl md:text-3xl lg:text-4xl block">Powering eCommerce. Built for Business Growth &amp; Scale.</span>
             </h1>
-            <p class="text-base md:text-lg text-gray-700 mb-6 font-medium max-w-xl mx-auto lg:mx-0 leading-relaxed">
-                OneStall Cargo is India's premier tech-enabled courier and logistics platform operated by <strong class="text-brand-navy">ANYURVA AYURVEDA PRIVATE LIMITED</strong>. Supporting B2C e-commerce shipping, B2B bulk cargo, international freight, and hyperlocal delivery across 29,000+ pin codes with 15+ delivery partners.
-            </p>
+            <div id="home-overview-copy" class="space-y-3 text-sm md:text-base text-gray-700 mb-5 font-medium max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                <p>
+                    OneStall Cargo is a technology-driven eCommerce shipping and logistics platform operated by <strong class="text-brand-navy">ANYURVA AYURVEDA PRIVATE LIMITED</strong>, empowering online sellers, D2C brands, retailers, and businesses with smarter shipping solutions.
+                </p>
+                <p>
+                    From B2C eCommerce deliveries and B2B cargo to international freight and hyperlocal shipping, we simplify logistics with a focus on reliability, transparency, shipment visibility, and customer satisfaction.
+                </p>
+                <p>
+                    With service reach across 29,000+ PIN codes in India, our mission is to make shipping more accessible, efficient, and dependable for businesses of every size.
+                </p>
+            </div>
+            <div class="mb-6 text-xs md:text-sm font-bold text-brand-navy space-y-0.5 max-w-xl mx-auto lg:mx-0">
+                <p>Your Business. Your Customers. Our Commitment to Better Shipping.</p>
+                <p class="text-brand-red">Built on Trust. Driven by Technology. Focused on Your Growth.</p>
+            </div>
 
             <!-- CTA -->
             <div class="flex flex-wrap gap-3 justify-center lg:justify-start">
@@ -113,7 +160,7 @@
             </div>
             <div class="hidden md:block w-px h-4 bg-gray-600"></div>
             <div class="flex-1 min-w-[120px]">
-                <div class="text-white font-medium text-xs md:text-sm">Trusted Delivery Partners</div>
+                <div class="text-white font-medium text-xs md:text-sm">Pan-India Logistics Network</div>
             </div>
             <div class="hidden md:block w-px h-4 bg-gray-600"></div>
             <div class="flex-1 min-w-[120px]">
@@ -171,12 +218,12 @@
                 </div>
             </div>
             <div class="w-full md:w-1/2">
-                <h3 class="text-xl md:text-2xl font-bold text-brand-navy mb-3">Automated Courier Allocation</h3>
-                <p class="text-gray-600 mb-4 text-sm md:text-base">Our system automatically allocates orders to the best courier partner based on historical performance, cost, and pin code serviceability.</p>
+                <h3 class="text-xl md:text-2xl font-bold text-brand-navy mb-3">Smart Dispatch &amp; Route Optimization</h3>
+                <p class="text-gray-600 mb-4 text-sm md:text-base">Our intelligent logistics engine automatically selects the fastest transit lane and dispatch hub based on SLA performance, cost efficiency, and PIN code coverage.</p>
                 <ul class="space-y-2 text-sm">
                     <li class="flex items-center"><i class="fa-solid fa-circle-check text-brand-red mr-2"></i> <span class="text-gray-700 font-medium">Reduce shipping costs</span></li>
-                    <li class="flex items-center"><i class="fa-solid fa-circle-check text-brand-red mr-2"></i> <span class="text-gray-700 font-medium">Increase delivery percentage</span></li>
-                    <li class="flex items-center"><i class="fa-solid fa-circle-check text-brand-red mr-2"></i> <span class="text-gray-700 font-medium">Rule-based allocation</span></li>
+                    <li class="flex items-center"><i class="fa-solid fa-circle-check text-brand-red mr-2"></i> <span class="text-gray-700 font-medium">Increase delivery success rate</span></li>
+                    <li class="flex items-center"><i class="fa-solid fa-circle-check text-brand-red mr-2"></i> <span class="text-gray-700 font-medium">Smart hub-to-door routing</span></li>
                 </ul>
             </div>
         </div>
@@ -272,7 +319,7 @@
 <section class="py-12 bg-gray-50 border-b border-gray-100 overflow-hidden relative">
     <div class="text-center mb-8">
         <h2 class="text-2xl md:text-3xl font-extrabold text-brand-navy">Integrated With Your Favorite Platforms</h2>
-        <p class="text-gray-500 font-medium mt-2">Connect your store and ship with India's top carriers in one click</p>
+        <p class="text-gray-500 font-medium mt-2">Connect your online store and automate pan-India shipping in one click</p>
     </div>
 
     <!-- Integrations Row (Colorful Boxes) - Scrolling Left -->
@@ -458,6 +505,34 @@
                     Explore B2B Cargo
                 </a>
             </div>
+        </div>
+    </div>
+</section>
+
+<!-- 9. Frequently Asked Questions (AEO & AI Answer Summary) -->
+<section id="home-faq" class="py-12 bg-white border-t border-gray-100" x-data="{ openHomeFaq: 0 }">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-8">
+            <span class="inline-block px-3 py-0.5 rounded-full border border-blue-200 bg-blue-50 text-brand-navy text-[10px] font-bold mb-2 uppercase tracking-wider">Quick Answers</span>
+            <h2 class="text-2xl md:text-3xl font-extrabold text-brand-navy">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="space-y-3">
+            @foreach($homeFaqs as $idx => $item)
+            <div class="bg-gray-50/70 rounded-xl border border-gray-200 overflow-hidden">
+                <button type="button" @click="openHomeFaq = (openHomeFaq === {{ $idx }} ? null : {{ $idx }})" class="w-full text-left px-5 py-4 flex justify-between items-center font-bold text-gray-900 text-sm md:text-base focus:outline-none">
+                    <span>{{ $item['q'] }}</span>
+                    <i class="fa-solid text-xs ml-3" :class="openHomeFaq === {{ $idx }} ? 'fa-chevron-up text-brand-red' : 'fa-chevron-down text-gray-400'"></i>
+                </button>
+                <div x-show="openHomeFaq === {{ $idx }}" class="px-5 pb-4 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
+                    {{ $item['a'] }}
+                </div>
+            </div>
+            @endforeach
+        </div>
+
+        <div class="text-center mt-6">
+            <a href="{{ route('faq') }}" class="text-xs font-bold text-brand-navy hover:text-brand-red transition">View all Shipping &amp; Logistics FAQs &rarr;</a>
         </div>
     </div>
 </section>

@@ -1,7 +1,7 @@
 @extends('layouts.public')
 
 @section('title', 'Logistics & Shipping Blog | OneStall Cargo Insights')
-@section('meta_description', 'Expert logistics guides, courier comparison tips, eCommerce shipping strategies, and cargo management advice from OneStall Cargo.')
+@section('meta_description', 'Expert logistics guides, shipping optimization tips, eCommerce fulfillment strategies, and cargo management advice from OneStall Cargo.')
 @section('meta_keywords', 'Logistics Blog India, Courier Service Guides, E-commerce Shipping Advice, How to Reduce Shipping Costs, B2B Cargo Guides')
 
 @section('breadcrumbs')
@@ -42,7 +42,7 @@
             OneStall Cargo <span class="text-brand-red">Logistics Knowledge Hub</span>
         </h1>
         <p class="mt-4 text-base md:text-lg text-gray-600 max-w-2xl mx-auto font-medium">
-            Proven strategies to optimize your supply chain, compare Indian courier rates, slash RTO losses, and scale eCommerce fulfillment.
+            Proven strategies to optimize your supply chain, lower shipping costs, slash RTO losses, and scale eCommerce fulfillment.
         </p>
 
         <!-- Search Form -->

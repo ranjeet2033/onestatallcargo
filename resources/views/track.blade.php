@@ -1,7 +1,7 @@
 @extends('layouts.public')
-@section('title', 'Track Shipment Online | Live Courier Tracking India | OneStall Cargo')
-@section('meta_description', 'Track your courier shipment in real time across India. Enter your AWB number to get instant live GPS status, delivery milestones, and expected arrival date.')
-@section('meta_keywords', 'Live Courier Tracking India, Track Consignment AWB, Real Time Parcel Tracking, Track Order Online, Delivery Status Check')
+@section('title', 'Track Shipment Online | Live Parcel & Cargo Tracking | OneStall Cargo')
+@section('meta_description', 'Track your OneStall Cargo shipment in real time across India. Enter your AWB or Shipment ID to get instant milestone updates, transit status, and delivery details.')
+@section('meta_keywords', 'Live Shipment Tracking India, Track Consignment AWB, Real Time Parcel Tracking, Track Order Online, OneStall Cargo Tracking')
 
 @section('breadcrumbs')
     <span class="text-gray-400">/</span>
@@ -13,9 +13,9 @@
 {!! json_encode([
     '@'.'context' => 'https://schema.org',
     '@type' => 'WebApplication',
-    'name' => 'OneStall Live Courier Tracking Tool',
+    'name' => 'OneStall Live Shipment Tracking Tool',
     'applicationCategory' => 'BusinessApplication',
-    'description' => 'Real-time multi-courier shipment tracking by AWB number or order ID across all major carriers in India.'
+    'description' => 'Real-time B2C parcel and B2B cargo shipment tracking by AWB number or order ID across 29,000+ PIN codes in India.'
 ], JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
 </script>
 <script type="application/ld+json">
@@ -56,7 +56,7 @@
                 </button>
             </div>
         </form>
-        <div class="text-[11px] text-gray-400 font-medium">Supports Delhivery, BlueDart, XpressBees, Shadowfax & all 15+ carriers</div>
+        <div class="text-[11px] text-gray-400 font-medium">Real-time tracking across 29,000+ PIN codes for B2C, B2B Cargo, International &amp; Hyperlocal shipments</div>
     </div>
 </section>
 

@@ -1,5 +1,29 @@
 @extends('layouts.public')
-@section('title', "COD Remittance & Settlement | OneStall Cargo Platform")
+@section('title', 'Fast COD Remittance & Early Settlement | OneStall Cargo Platform')
+@section('meta_description', 'Receive Cash on Delivery (COD) payouts in 1-2 business days directly to your bank account with automated order-level GST reconciliation on OneStall Cargo.')
+@section('meta_keywords', 'Fast COD Remittance India, 1-2 Day COD Settlement, Early COD Payout, eCommerce Cash Flow, OneStall Cargo COD')
+
+@section('breadcrumbs')
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-500">Platform</span>
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-900 font-medium">COD Remittance</span>
+@endsection
+
+@section('schema_json')
+<script type="application/ld+json">
+{!! json_encode(seo()->serviceSchema([
+    'name' => 'OneStall Cargo Express COD Remittance Engine',
+    'type' => 'eCommerce Cash on Delivery Settlement Service',
+    'description' => 'Fast 24-48 hour COD remittance payouts with automated NEFT/RTGS settlement and GST-compliant ledgers.'
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+<script type="application/ld+json">
+{!! json_encode(seo()->breadcrumbSchema([
+    'COD Remittance' => route('platform.cod')
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+@endsection
 
 @section('content')
 <!-- 1. Hero Section -->
@@ -103,7 +127,7 @@
                     <i class="fa-solid fa-file-invoice-dollar text-brand-red"></i>
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 mb-2">Automated Order Reconciliation</h3>
-                <p class="text-sm text-gray-600">Every single rupee collected by courier partners is automatically matched against AWB numbers with zero manual spreadsheets.</p>
+                <p class="text-sm text-gray-600">Every single rupee collected upon delivery is automatically matched against AWB numbers with zero manual spreadsheets.</p>
             </div>
 
             <div class="bg-gray-50/70 p-6 rounded-2xl border border-gray-100 hover:shadow-md transition">
@@ -135,7 +159,7 @@
                     <i class="fa-solid fa-triangle-exclamation text-teal-600"></i>
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 mb-2">Short Remittance Protection</h3>
-                <p class="text-sm text-gray-600">Automated system flags if a courier partner remits less than the actual invoice amount collected from the buyer.</p>
+                <p class="text-sm text-gray-600">Automated reconciliation flags any discrepancy if remitted COD is less than the actual invoice amount collected from the buyer.</p>
             </div>
         </div>
     </div>

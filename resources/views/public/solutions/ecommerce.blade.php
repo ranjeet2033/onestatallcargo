@@ -1,8 +1,8 @@
 @extends('layouts.public')
 
 @section('title', 'E-Commerce Shipping Solutions & Logistics Platform India | OneStall')
-@section('meta_description', 'All-in-one e-commerce shipping solutions in India. Integrate Shopify, WooCommerce, and marketplaces to automate AWB generation, courier allocation, and NDR tracking.')
-@section('meta_keywords', 'E-commerce Shipping Solutions, Tech-Enabled Logistics India, Multi-Carrier Logistics, Shopify Courier Integration, WooCommerce Shipping')
+@section('meta_description', 'All-in-one eCommerce shipping solutions in India. Integrate Shopify, WooCommerce, and marketplaces to automate AWB generation, dispatch routing, and NDR tracking.')
+@section('meta_keywords', 'E-commerce Shipping Solutions, eCommerce Logistics Platform India, Shopify Shipping Integration, WooCommerce Logistics, Automated Order Fulfillment')
 
 @section('breadcrumbs')
     <span class="text-gray-400">/</span>
@@ -15,9 +15,9 @@
 <script type="application/ld+json">
 {!! json_encode(seo()->serviceSchema([
     'name' => 'OneStall E-Commerce Shipping & Logistics Platform',
-    'type' => 'E-Commerce Shipping & Multi-Carrier Logistics Integration',
+    'type' => 'E-Commerce Shipping & Store Fulfillment Integration',
     'areaServed' => 'India',
-    'description' => 'Automated e-commerce shipping integration for Shopify, WooCommerce, Magento, and custom stores with instant AWB generation and multi-carrier courier allocation.'
+    'description' => 'Automated eCommerce shipping integration for Shopify, WooCommerce, Magento, and custom stores with instant AWB generation and smart dispatch routing.'
 ]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
 </script>
 <script type="application/ld+json">

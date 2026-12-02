@@ -22,6 +22,10 @@
     <meta name="description" content="{{ $rawDesc }}">
     <meta name="keywords" content="{{ $rawKeywords }}">
     <link rel="canonical" href="{{ $canonicalUrl }}">
+    <link rel="alternate" hreflang="en-IN" href="{{ $canonicalUrl }}">
+    <link rel="alternate" hreflang="x-default" href="{{ $canonicalUrl }}">
+    <link rel="alternate" type="text/plain" title="LLMs Context" href="{{ url('/llms.txt') }}">
+    <link rel="alternate" type="text/plain" title="LLMs Full Knowledge Base" href="{{ url('/llms-full.txt') }}">
     <meta name="robots" content="{{ $robotsDirective }}">
     <meta name="author" content="OneStall Cargo">
     <meta name="publisher" content="ANYURVA AYURVEDA PRIVATE LIMITED">
@@ -44,7 +48,7 @@
     <meta property="og:image:secure_url" content="{{ $ogImage }}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="OneStall Cargo - Tech-Enabled Logistics & Courier Platform">
+    <meta property="og:image:alt" content="OneStall Cargo - Technology-Driven eCommerce Shipping &amp; Logistics Platform">
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image">
@@ -487,7 +491,7 @@
                         </picture>
                     </div>
                     <p class="text-sm leading-relaxed mb-4 text-gray-400">
-                        OneStall Cargo is India's tech-enabled logistics platform powering 10,000+ businesses with automated courier allocation, 1-2 day COD remittance, heavy B2B freight, and a nationwide network covering 29,000+ pin codes.
+                        OneStall Cargo is a technology-driven eCommerce shipping and logistics platform operated by ANYURVA AYURVEDA PRIVATE LIMITED, powering B2C deliveries, B2B cargo, international freight, and hyperlocal shipping across 29,000+ PIN codes in India.
                     </p>
 
                     <!-- Official Social Media Channels -->

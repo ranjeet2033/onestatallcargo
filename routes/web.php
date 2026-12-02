@@ -6,13 +6,27 @@ use App\Http\Controllers\AdminController;
 use App\Http\Controllers\AuthController;
 
 Route::get('/sitemap.xml', [\App\Http\Controllers\SitemapController::class, 'index'])->name('sitemap');
+Route::get('/llms.txt', function () {
+    $path = public_path('llms.txt');
+    $content = file_exists($path) ? file_get_contents($path) : '';
+    return response($content, 200, [
+        'Content-Type' => 'text/plain; charset=utf-8',
+    ]);
+})->name('llms');
+Route::get('/llms-full.txt', function () {
+    $path = public_path('llms-full.txt');
+    $content = file_exists($path) ? file_get_contents($path) : '';
+    return response($content, 200, [
+        'Content-Type' => 'text/plain; charset=utf-8',
+    ]);
+})->name('llms.full');
 
 Route::get('/', function () { 
     $services = \App\Models\Service::where('is_active', true)->get();
     $testimonials = \App\Models\Testimonial::where('is_active', true)->get();
     $faqs = \App\Models\Faq::where('is_active', true)->orderBy('sort_order')->get();
     return view('welcome', compact('services', 'testimonials', 'faqs')); 
-});
+})->name('home');
 Route::post('/contact', [\App\Http\Controllers\PublicContactController::class, 'store'])->name('contact.post');
 Route::get('/contact', function () { return view('contact'); })->name('contact');
 Route::get('/services', function () { 

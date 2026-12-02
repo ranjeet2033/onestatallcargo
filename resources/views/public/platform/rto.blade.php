@@ -1,5 +1,29 @@
 @extends('layouts.public')
-@section('title', "RTO Reduction & Risk Intelligence | OneStall Cargo Platform")
+@section('title', 'RTO Reduction & Reverse Logistics | OneStall Cargo Platform')
+@section('meta_description', 'Minimize Return to Origin (RTO) losses with pre-dispatch COD risk scoring, address verification, and real-time reverse logistics tracking on OneStall Cargo.')
+@section('meta_keywords', 'RTO Reduction India, Reverse Logistics Platform, Return Shipping Management, Undelivered Parcel Tracking, OneStall Cargo')
+
+@section('breadcrumbs')
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-500">Platform</span>
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-900 font-medium">RTO Management</span>
+@endsection
+
+@section('schema_json')
+<script type="application/ld+json">
+{!! json_encode(seo()->serviceSchema([
+    'name' => 'OneStall Cargo RTO Reduction & Reverse Logistics',
+    'type' => 'Return-to-Origin Prevention & Reverse Supply Chain',
+    'description' => 'Pre-dispatch COD risk intelligence, address validation, and automated reverse logistics tracking for Indian eCommerce sellers.'
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+<script type="application/ld+json">
+{!! json_encode(seo()->breadcrumbSchema([
+    'RTO Management' => route('platform.rto')
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+@endsection
 
 @section('content')
 <!-- 1. Hero Section -->
@@ -164,8 +188,8 @@
             </div>
             <div class="bg-white p-6 rounded-xl border border-gray-100">
                 <div class="w-10 h-10 rounded-full bg-brand-navy text-white font-bold flex items-center justify-center mx-auto mb-4 text-sm">3</div>
-                <h4 class="font-bold text-gray-900 mb-2 text-base">Safe Courier Route</h4>
-                <p class="text-xs text-gray-600">Order allocated to courier with highest SLA in that pin code.</p>
+                <h4 class="font-bold text-gray-900 mb-2 text-base">Smart Route Selection</h4>
+                <p class="text-xs text-gray-600">Orders are dispatched via the highest-SLA transit lane in that PIN code.</p>
             </div>
             <div class="bg-white p-6 rounded-xl border border-gray-100">
                 <div class="w-10 h-10 rounded-full bg-brand-navy text-white font-bold flex items-center justify-center mx-auto mb-4 text-sm">4</div>

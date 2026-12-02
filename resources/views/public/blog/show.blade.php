@@ -80,7 +80,7 @@
         <div class="my-12 p-8 rounded-2xl bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
                 <h3 class="text-xl font-extrabold text-brand-navy mb-1">Looking to Optimize Your Shipping Operations?</h3>
-                <p class="text-sm text-gray-600">Connect 15+ top courier partners in India, lower shipping costs, and get 1-2 day COD remittance with OneStall Cargo.</p>
+                <p class="text-sm text-gray-600">Ship across 29,000+ PIN codes in India with B2C express delivery, B2B cargo, and 1-2 day COD remittance on OneStall Cargo.</p>
             </div>
             <div class="flex-shrink-0">
                 <a href="{{ route('register') }}" class="px-6 py-3 rounded-full bg-brand-red text-white text-sm font-bold hover:bg-brand-redHover transition shadow-md whitespace-nowrap">

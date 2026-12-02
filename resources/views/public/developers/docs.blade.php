@@ -1,6 +1,23 @@
 @extends('layouts.public')
 @section('title', "OneStall Cargo API Documentation | Developer Reference")
-@section('meta_description', "Comprehensive RESTful API documentation for OneStall Cargo. Integrate automated rate calculation, AWB generation, courier tracking, and webhooks.")
+@section('meta_description', "Comprehensive RESTful API documentation for OneStall Cargo. Integrate automated rate calculation, AWB generation, shipment tracking, and webhooks.")
+@section('meta_keywords', 'OneStall Cargo API Docs, Shipping REST API, Order Booking API, AWB Generation API, Logistics Webhooks')
+
+@section('breadcrumbs')
+    <span class="text-gray-400">/</span>
+    <a href="{{ route('developers') }}" class="hover:text-brand-red transition">Developers</a>
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-900 font-medium">API Documentation</span>
+@endsection
+
+@section('schema_json')
+<script type="application/ld+json">
+{!! json_encode(seo()->breadcrumbSchema([
+    'Developers' => route('developers'),
+    'API Documentation' => route('docs')
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+@endsection
 
 @section('content')
 <!-- Header Banner -->

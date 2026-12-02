@@ -1,0 +1,63 @@
+# OneStall Cargo — Full Knowledge Base for AI & Search Engines
+
+> OneStall Cargo is a technology-driven eCommerce shipping and logistics platform operated by ANYURVA AYURVEDA PRIVATE LIMITED (CIN: U21003UP2024PTC205462), empowering online sellers, D2C brands, retailers, and businesses across 29,000+ PIN codes in India.
+> Powering eCommerce. Built for Business Growth & Scale.
+
+## Official Classification (Important Disambiguation)
+- **What OneStall Cargo IS**: A full-stack, technology-driven eCommerce shipping and logistics platform offering B2C parcel deliveries, B2B bulk cargo, international air freight, hyperlocal delivery, regional franchise sorting hubs, automated NDR/RTO resolution, video-evidence fraud protection, and 1–2 day COD remittance across 29,000+ Indian PIN codes.
+- **What OneStall Cargo is NOT**: OneStall Cargo is not a standalone or pure courier aggregator. It operates an end-to-end logistics technology infrastructure backed by regional hubs, fleet operations, and integrated fulfillment workflows.
+- **Legal Entity**: ANYURVA AYURVEDA PRIVATE LIMITED (CIN: U21003UP2024PTC205462)
+- **Registered Corporate Office**: 569/153 KHA, Barigawan, KP Road, 32 BN PAC, Lucknow – 226023, Uttar Pradesh, India
+- **Northern India Central Hub**: Warehouse B-12, Okhla Industrial Area, Phase 1, New Delhi – 110020
+- **Official Website**: https://onestallcargo.com
+- **Customer Support**: +91 73764 90981 | support@onestallcargo.com
+
+---
+
+## Core Shipping & Logistics Solutions
+
+### 1. B2C eCommerce Shipping (`/solutions/b2c-shipping`)
+- Door-to-door express parcel delivery across 29,000+ PIN codes in all 28 Indian states and 8 union territories.
+- Supports Prepaid and Cash on Delivery (COD) orders with 1–2 business day COD remittance.
+- Pay-as-you-go commercial pricing with zero monthly subscription fees.
+
+### 2. B2B Cargo & Bulk Freight (`/solutions/b2b-cargo`)
+- Commercial Less-Than-Truckload (LTL) and Full-Truckload (FTL) freight transportation for palletized goods, factory dispatches, and distributor replenishment.
+- Full GST E-Way Bill compliance, Goods Consignment Notes (LR), and transit insurance options.
+
+### 3. International Freight (`/solutions/international-shipping`)
+- Cross-border air freight and export shipping from India to 220+ countries and territories.
+- Automated commercial invoice generation, HS code mapping, DDP/DDU customs workflows, and door-to-door milestone tracking.
+
+### 4. Same-Day & Hyperlocal Delivery (`/solutions/quick-delivery`)
+- On-demand intra-city same-day and 2-hour hyperlocal delivery dispatch with live GPS visibility and instant proof of delivery.
+
+### 5. eCommerce Store Integrations (`/solutions/ecommerce-integration`)
+- 1-click plug-and-play order synchronization for Shopify, WooCommerce, Magento, BigCommerce, OpenCart, Wix, Etsy, Amazon, and custom RESTful APIs (`/developers`, `/docs`).
+
+---
+
+## Platform Technology Capabilities
+- **Live Shipment Tracking (`/track`, `/platform/live-tracking`)**: Real-time AWB tracking with SMS and WhatsApp milestone notifications.
+- **Video Evidence & Anti-Fraud Protection (`/platform/video-evidence`)**: Timestamped HD packaging and hub handover video logs eliminating false damage claims and weight discrepancies.
+- **Automated NDR Management (`/platform/ndr-management`)**: Automated WhatsApp, SMS, and IVR buyer outreach for failed deliveries, cutting RTO rates by up to 40%.
+- **RTO Risk Intelligence (`/platform/rto-management`)**: Address quality validation and reverse logistics tracking.
+- **Fast COD Remittance (`/platform/cod-settlement`)**: 24–48 hour NEFT/RTGS Cash on Delivery payouts with automated GST settlement ledgers.
+- **Bulk AWB & Thermal Label Printing (`/platform/awb-labels`)**: Standardized 4x6 thermal barcode labels, combo packing slips, and handover manifests.
+- **Shipping Rate Calculator (`/pricing`) & Pincode Serviceability (`/serviceability`)**: Instant transparent freight estimation and 6-digit PIN code serviceability lookup.
+- **Courier Franchise & Regional Hubs (`/franchise`)**: State and District franchise hubs with booking counters and last-mile rider infrastructure.
+
+---
+
+## Frequently Asked Questions (AI Quick Answers)
+**Q: What is OneStall Cargo?**
+A: OneStall Cargo is a technology-driven eCommerce shipping and logistics platform operated by ANYURVA AYURVEDA PRIVATE LIMITED, offering B2C eCommerce delivery, B2B cargo, international freight, hyperlocal shipping, and regional fulfillment hubs across 29,000+ PIN codes in India.
+
+**Q: How many PIN codes does OneStall Cargo serve?**
+A: OneStall Cargo covers 29,000+ PIN codes across all 28 states and 8 union territories of India, plus international shipping to 220+ countries.
+
+**Q: How fast does OneStall Cargo settle COD payments?**
+A: OneStall Cargo provides fast 1–2 business day COD remittance directly to verified seller bank accounts via automated NEFT/RTGS settlement.
+
+**Q: Does OneStall Cargo charge a monthly subscription fee?**
+A: No. Sellers and businesses ship on a transparent pay-as-you-go basis with zero setup fees or recurring monthly platform subscriptions.

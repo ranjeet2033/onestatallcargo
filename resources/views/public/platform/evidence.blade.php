@@ -1,5 +1,29 @@
 @extends('layouts.public')
-@section('title', "Video Evidence & Fraud Protection | OneStall Cargo Platform")
+@section('title', 'Video Evidence & Fraud Protection | OneStall Cargo Platform')
+@section('meta_description', 'Protect your eCommerce business from fake damage claims and weight disputes with timestamped HD packing videos and hub handover inspection logs on OneStall Cargo.')
+@section('meta_keywords', 'Logistics Video Evidence, Packaging Fraud Protection, Weight Dispute Proof, Anti-Fraud Shipping Tech, OneStall Cargo')
+
+@section('breadcrumbs')
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-500">Platform</span>
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-900 font-medium">Video Evidence</span>
+@endsection
+
+@section('schema_json')
+<script type="application/ld+json">
+{!! json_encode(seo()->serviceSchema([
+    'name' => 'OneStall Cargo Video Evidence & Dispute Protection',
+    'type' => 'Logistics Audit Trail & Anti-Fraud Protection',
+    'description' => 'HD packing station and hub handover video recording indexed by AWB barcode to prevent fake claims and weight disputes.'
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+<script type="application/ld+json">
+{!! json_encode(seo()->breadcrumbSchema([
+    'Video Evidence' => route('platform.evidence')
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+@endsection
 
 @section('content')
 <!-- 1. Hero Section -->

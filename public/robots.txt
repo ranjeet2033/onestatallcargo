@@ -1,8 +1,38 @@
-# OneStall Cargo Robots.txt - Production Technical SEO Configuration
+# OneStall Cargo Robots.txt - Production Technical SEO & AI Crawler Configuration
 # Website: https://onestallcargo.com/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: Bingbot
+Allow: /
+
+# AI Search & Generative Engine Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
 
 User-agent: *
 Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /images/
 Allow: /downloads/
 Allow: /storage/*.jpg
@@ -26,6 +56,7 @@ Disallow: /register
 Disallow: /forgot-password
 Disallow: /reset-password
 Disallow: /ndr/resolve/
+Disallow: /ref/
 
-# Sitemap directive
+# Sitemap & AI Context directives
 Sitemap: https://onestallcargo.com/sitemap.xml

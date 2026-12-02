@@ -50,10 +50,10 @@
             <div class="prose max-w-none text-gray-700 leading-relaxed space-y-6 text-sm">
                 @if($docType === 'privacy')
                     <h2 class="text-xl font-bold text-gray-900">1. Information We Collect</h2>
-                    <p>OneStall Cargo collects information necessary to provide seamless courier aggregation, logistics fulfillment, live tracking, and COD remittance. This includes shipper account details (name, business name, GSTIN, PAN, bank account for remittances, email, phone number) and consignee information (delivery address, pincode, contact phone number).</p>
+                    <p>OneStall Cargo collects information necessary to provide seamless eCommerce shipping, logistics fulfillment, live tracking, and COD remittance. This includes shipper account details (name, business name, GSTIN, PAN, bank account for remittances, email, phone number) and consignee information (delivery address, pincode, contact phone number).</p>
 
                     <h2 class="text-xl font-bold text-gray-900">2. How We Use Your Data</h2>
-                    <p>We use collected data strictly for booking shipments with carrier partners, generating Air Waybills (AWBs), facilitating automated Non-Delivery Report (NDR) buyer communication, processing COD payouts, and providing real-time tracking updates. We do not sell your personal or customer data to third-party advertisers.</p>
+                    <p>We use collected data strictly for booking shipments, dispatch routing, generating Air Waybills (AWBs), facilitating automated Non-Delivery Report (NDR) buyer communication, processing COD payouts, and providing real-time tracking updates. We do not sell your personal or customer data to third-party advertisers.</p>
 
                     <h2 class="text-xl font-bold text-gray-900">3. Data Security & Retention</h2>
                     <p>All sensitive information, including API keys and bank account details, is encrypted using industry-standard AES-256 protocols. Packaging video evidence recorded on our platform is stored securely and accessible only for dispute resolution audits.</p>
@@ -63,16 +63,16 @@
 
                 @elseif($docType === 'terms')
                     <h2 class="text-xl font-bold text-gray-900">1. Services Provided</h2>
-                    <p>OneStall Cargo operates a logistics technology platform that connects merchants, manufacturers, and individuals with licensed courier and freight carriers. We facilitate rate calculation, label printing, pickup scheduling, tracking, and cash on delivery collection.</p>
+                    <p>OneStall Cargo (operated by Anyurva Ayurveda Private Limited) operates a technology-driven eCommerce shipping and logistics platform providing B2C parcel delivery, B2B freight transport, international shipping, and hyperlocal logistics. We facilitate rate calculation, label printing, pickup scheduling, live tracking, and cash on delivery collection.</p>
 
                     <h2 class="text-xl font-bold text-gray-900">2. Shipper Obligations & Prohibited Goods</h2>
-                    <p>Shippers must accurately declare package contents, dimensions, and actual gross weight. Shippers are strictly prohibited from booking hazardous materials, explosives, illegal contraband, live animals, or currency notes as defined by the Indian Postal Act and carrier regulations.</p>
+                    <p>Shippers must accurately declare package contents, dimensions, and actual gross weight. Shippers are strictly prohibited from booking hazardous materials, explosives, illegal contraband, live animals, or currency notes as defined by Indian law and applicable transport regulations.</p>
 
                     <h2 class="text-xl font-bold text-gray-900">3. Weight Discrepancies & Adjustments</h2>
-                    <p>All parcels are re-weighed by carrier automated volumetric scanners. Any discrepancy between declared weight and scanned weight will result in automated adjustment against the shipper's wallet balance. Shippers may submit dispute proof via our Video Evidence platform within 7 calendar days.</p>
+                    <p>All parcels are re-weighed by automated volumetric scanners at sorting hubs. Any discrepancy between declared weight and scanned weight will result in automated adjustment against the shipper's wallet balance. Shippers may submit dispute proof via our Video Evidence platform within 7 calendar days.</p>
 
                     <h2 class="text-xl font-bold text-gray-900">4. Cash on Delivery (COD) & Remittances</h2>
-                    <p>COD funds collected by courier partners are remitted according to the merchant's selected cycle (standard 1-2 days). OneStall Cargo reserves the right to withhold disputed freight charges from COD remittances where fraudulent activity is detected.</p>
+                    <p>COD funds collected upon parcel delivery are remitted according to the merchant's selected cycle (standard 1-2 days). OneStall Cargo reserves the right to withhold disputed freight charges from COD remittances where fraudulent activity is detected.</p>
 
                 @else
                     <h2 class="text-xl font-bold text-gray-900">1. What Are Cookies?</h2>

@@ -1,5 +1,29 @@
 @extends('layouts.public')
-@section('title', "Automated NDR Management | OneStall Cargo Platform")
+@section('title', 'Automated NDR Management | Reduce E-Commerce RTO | OneStall Cargo')
+@section('meta_description', 'Convert failed deliveries into successful handovers with automated IVR, WhatsApp, and SMS buyer verification workflows on the OneStall Cargo NDR engine.')
+@section('meta_keywords', 'Automated NDR Management, RTO Reduction System, Buyer Delivery Confirmation, IVR NDR Verification, OneStall Cargo')
+
+@section('breadcrumbs')
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-500">Platform</span>
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-900 font-medium">NDR Management</span>
+@endsection
+
+@section('schema_json')
+<script type="application/ld+json">
+{!! json_encode(seo()->serviceSchema([
+    'name' => 'OneStall Cargo Automated NDR Management Engine',
+    'type' => 'Non-Delivery Resolution & Reattempt Automation',
+    'description' => 'Automated WhatsApp, SMS, and IVR buyer outreach to resolve non-delivery exceptions and cut RTO losses by up to 40%.'
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+<script type="application/ld+json">
+{!! json_encode(seo()->breadcrumbSchema([
+    'NDR Management' => route('platform.ndr')
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+@endsection
 
 @section('content')
 <!-- 1. Hero Section -->

@@ -62,7 +62,7 @@
                     </div>
                     <div>
                         <h3 class="font-extrabold text-base">Pincode {{ $result['pincode'] }} is 100% Serviceable</h3>
-                        <p class="text-xs text-green-700">Covered by OneStall Cargo multi-carrier network</p>
+                        <p class="text-xs text-green-700">Covered by the OneStall Cargo nationwide logistics network</p>
                     </div>
                 </div>
                 <div class="grid grid-cols-2 gap-3 pt-3 border-t border-green-200 text-xs">
@@ -98,7 +98,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-12">
             <h2 class="text-2xl md:text-3xl font-extrabold text-brand-navy mb-3">Extensive Coverage Across India</h2>
-            <p class="text-sm md:text-base text-gray-600">Delivering to every corner of India through our integrated 15+ carrier infrastructure.</p>
+            <p class="text-sm md:text-base text-gray-600">Delivering to every corner of India through OneStall Cargo's integrated logistics and regional hub infrastructure.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
@@ -108,9 +108,9 @@
                 <p class="text-xs text-gray-500">Tier-1 metros, Tier-2/3 smart cities, and rural postal zones.</p>
             </div>
             <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200">
-                <div class="text-3xl font-black text-brand-red mb-1">15+</div>
-                <h4 class="text-sm font-bold text-gray-900 mb-1">Integrated Couriers</h4>
-                <p class="text-xs text-gray-500">Delhivery, BlueDart, XpressBees, Shadowfax &amp; more.</p>
+                <div class="text-3xl font-black text-brand-red mb-1">B2C &amp; B2B</div>
+                <h4 class="text-sm font-bold text-gray-900 mb-1">All Shipping Modes</h4>
+                <p class="text-xs text-gray-500">Express parcel, B2B LTL/FTL cargo, and hyperlocal dispatch.</p>
             </div>
             <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200">
                 <div class="text-3xl font-black text-brand-navy mb-1">99.4%</div>

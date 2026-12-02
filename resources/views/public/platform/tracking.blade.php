@@ -1,5 +1,29 @@
 @extends('layouts.public')
-@section('title', "Real-Time Live Tracking | OneStall Cargo Platform")
+@section('title', 'Real-Time Shipment Live Tracking | OneStall Cargo Platform')
+@section('meta_description', 'Deliver a branded post-purchase experience with real-time live shipment tracking, WhatsApp and SMS milestone alerts, and unified tracking APIs on OneStall Cargo.')
+@section('meta_keywords', 'Real-Time Shipment Tracking, Live Parcel Tracking Page, WhatsApp Delivery Alerts, Unified Tracking API, OneStall Cargo')
+
+@section('breadcrumbs')
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-500">Platform</span>
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-900 font-medium">Live Tracking</span>
+@endsection
+
+@section('schema_json')
+<script type="application/ld+json">
+{!! json_encode(seo()->serviceSchema([
+    'name' => 'OneStall Cargo Real-Time Shipment Tracking Platform',
+    'type' => 'Live Parcel & Freight Tracking Infrastructure',
+    'description' => 'Branded tracking pages, real-time GPS milestone updates, and automated buyer SMS/WhatsApp notifications across 29,000+ PIN codes.'
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+<script type="application/ld+json">
+{!! json_encode(seo()->breadcrumbSchema([
+    'Live Tracking' => route('platform.tracking')
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+@endsection
 
 @section('content')
 <!-- 1. Hero Section -->
@@ -127,7 +151,7 @@
                     <i class="fa-solid fa-code"></i>
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 mb-2">Unified Tracking API</h3>
-                <p class="text-sm text-gray-600">Query tracking status across all 15+ carrier partners using a single standardized REST API payload.</p>
+                <p class="text-sm text-gray-600">Query live shipment milestones across all B2C, B2B cargo, and hyperlocal deliveries using a single standardized REST API payload.</p>
             </div>
 
             <div class="bg-gray-50/70 p-6 rounded-2xl border border-gray-100 hover:shadow-md transition">

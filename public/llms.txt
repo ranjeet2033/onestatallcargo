@@ -1,0 +1,32 @@
+# OneStall Cargo
+
+> OneStall Cargo is a technology-driven eCommerce shipping and logistics platform operated by ANYURVA AYURVEDA PRIVATE LIMITED (CIN: U21003UP2024PTC205462), empowering online sellers, D2C brands, retailers, and businesses across 29,000+ PIN codes in India.
+
+## Company Identity & Classification
+- **Brand Name**: OneStall Cargo
+- **Legal Corporate Entity**: ANYURVA AYURVEDA PRIVATE LIMITED
+- **CIN**: U21003UP2024PTC205462
+- **Business Model**: Technology-driven eCommerce shipping and logistics platform (B2C eCommerce deliveries, B2B cargo & freight transport, international freight, hyperlocal delivery, and nationwide hub/franchise fulfillment infrastructure). Note: OneStall Cargo operates as a full-stack logistics and shipping platform — not a standalone courier aggregator.
+- **Registered Corporate Office**: 569/153 KHA, Barigawan, KP Road, 32 BN PAC, Lucknow – 226023, Uttar Pradesh, India
+- **Operational Hub (Delhi NCR)**: Warehouse B-12, Okhla Industrial Area, Phase 1, New Delhi – 110020
+- **Coverage**: 29,000+ PIN codes across all 28 states and 8 union territories in India, plus international air freight to 220+ countries.
+- **Contact**: +91 73764 90981 | support@onestallcargo.com | https://onestallcargo.com
+
+## Core Logistics Solutions
+- [B2C eCommerce Shipping](https://onestallcargo.com/solutions/b2c-shipping): Nationwide doorstep parcel delivery with automated NDR workflows, RTO reduction, and 1-2 day COD remittance.
+- [B2B Cargo & Bulk Freight](https://onestallcargo.com/solutions/b2b-cargo): Commercial LTL and FTL heavy cargo movement with E-Way Bill compliance and transit insurance.
+- [International Freight](https://onestallcargo.com/solutions/international-shipping): Cross-border export air cargo and customs clearance support across 220+ countries.
+- [Hyperlocal & Same-Day Delivery](https://onestallcargo.com/solutions/quick-delivery): Rapid intra-city same-day and 2-hour delivery dispatch.
+- [eCommerce Integrations](https://onestallcargo.com/solutions/ecommerce-integration): 1-click store connectors for Shopify, WooCommerce, Magento, and RESTful APIs.
+
+## Platform Features & Tools
+- [Live Shipment Tracking](https://onestallcargo.com/track): Real-time AWB tracking across India.
+- [Shipping Rate Calculator](https://onestallcargo.com/pricing): Instant B2C parcel and B2B cargo rate estimation.
+- [Pincode Serviceability Checker](https://onestallcargo.com/serviceability): Verify delivery, prepaid, COD, and cargo availability across 29,000+ PIN codes.
+- [Video Evidence Protection](https://onestallcargo.com/platform/video-evidence): Timestamped packaging and hub handover recordings for dispute protection.
+- [Automated NDR & RTO Management](https://onestallcargo.com/platform/ndr-management): Proactive buyer confirmation and return-to-origin mitigation.
+- [Fast COD Remittance](https://onestallcargo.com/platform/cod-settlement): 1-2 day Cash on Delivery settlement cycles.
+- [Courier Franchise Network](https://onestallcargo.com/franchise): Regional sorting hubs, district franchises, and delivery centers across India.
+- [Developer API Documentation](https://onestallcargo.com/docs): REST API reference, OpenAPI spec, and Postman collection.
+- [About OneStall Cargo](https://onestallcargo.com/about): Corporate overview, mission, and infrastructure.
+- [Logistics Knowledge Hub (Blog)](https://onestallcargo.com/blog): Guides on eCommerce shipping, B2B freight, RTO reduction, and logistics automation.

@@ -1,5 +1,29 @@
 @extends('layouts.public')
-@section('title', "AWB & Thermal Label Printing | OneStall Cargo Platform")
+@section('title', 'Automated AWB Generation & Bulk Shipping Labels | OneStall Cargo')
+@section('meta_description', 'Generate compliant 4x6 thermal barcode labels, combo packing slips, and AWB manifests in bulk in one click on the OneStall Cargo logistics platform.')
+@section('meta_keywords', 'Automated AWB Generation, Thermal Shipping Label Generator, Bulk AWB Printing, Standardized Shipping Slips, OneStall Cargo')
+
+@section('breadcrumbs')
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-500">Platform</span>
+    <span class="text-gray-400">/</span>
+    <span class="text-gray-900 font-medium">AWB &amp; Thermal Labels</span>
+@endsection
+
+@section('schema_json')
+<script type="application/ld+json">
+{!! json_encode(seo()->serviceSchema([
+    'name' => 'OneStall Cargo Automated AWB & Thermal Label Platform',
+    'type' => 'Logistics Fulfillment & Barcode Label Automation',
+    'description' => 'Generate standardized 4x6 thermal shipping labels, packing invoices, and dispatch manifests in bulk.'
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+<script type="application/ld+json">
+{!! json_encode(seo()->breadcrumbSchema([
+    'AWB & Labels' => route('platform.awb')
+]), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
+</script>
+@endsection
 
 @section('content')
 <!-- 1. Hero Section -->
@@ -71,7 +95,7 @@
             </div>
             <div>
                 <div class="text-2xl md:text-3xl font-black text-white">Unified</div>
-                <div class="text-xs md:text-sm text-gray-300">Multi-Carrier Format</div>
+                <div class="text-xs md:text-sm text-gray-300">Standardized Format</div>
             </div>
         </div>
     </div>
@@ -127,7 +151,7 @@
                     <i class="fa-solid fa-layer-group text-orange-600"></i>
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 mb-2">Unified Label Format</h3>
-                <p class="text-sm text-gray-600">Standardized 1-page layout whether shipping via Delhivery, BlueDart, or Shadowfax to simplify packing operations.</p>
+                <p class="text-sm text-gray-600">Standardized 1-page layout across B2C express, B2B cargo, and hyperlocal shipments to simplify warehouse packing operations.</p>
             </div>
 
             <div class="bg-gray-50/70 p-6 rounded-2xl border border-gray-100 hover:shadow-md transition">

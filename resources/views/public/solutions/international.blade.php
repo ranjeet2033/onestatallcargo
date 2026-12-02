@@ -200,7 +200,7 @@
             <div class="bg-white p-6 rounded-xl border border-gray-100">
                 <div class="w-10 h-10 rounded-full bg-brand-navy text-white font-bold flex items-center justify-center mx-auto mb-4 text-sm">4</div>
                 <h4 class="font-bold text-gray-900 mb-2 text-base">Global Doorstep Delivery</h4>
-                <p class="text-xs text-gray-600">Final delivery via top destination country courier partners.</p>
+                <p class="text-xs text-gray-600">Final doorstep delivery across destination countries with live milestone tracking.</p>
             </div>
         </div>
     </div>

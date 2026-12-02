@@ -13,10 +13,10 @@ class SeoContentSeeder extends Seeder
         // 1. Seed Core Logistics Services
         $services = [
             [
-                'title' => 'B2C Express Courier Shipping',
+                'title' => 'B2C Express Parcel Shipping',
                 'slug' => 'b2c-express-courier',
                 'icon' => 'fa-solid fa-box',
-                'description' => 'Fast, door-to-door express parcel delivery across 29,000+ pin codes in India. Powered by automated multi-carrier allocation, 1-2 day express COD remittance, and proactive NDR resolution to slash RTO losses.',
+                'description' => 'Fast, door-to-door express parcel delivery across 29,000+ PIN codes in India. Powered by smart dispatch routing, 1-2 day express COD remittance, and proactive NDR resolution to slash RTO losses.',
                 'is_active' => true,
             ],
             [
@@ -67,8 +67,8 @@ class SeoContentSeeder extends Seeder
         $faqs = [
             [
                 'category' => 'shipping',
-                'question' => 'How does OneStall Cargo allocate the best courier partner for each shipment?',
-                'answer' => 'OneStall Cargo uses an automated rule-based courier allocation engine that analyzes historical delivery success rates, pickup transit speed, cost efficiency, and real-time pincode performance among 15+ integrated carrier partners (including Delhivery, BlueDart, XpressBees, and Shadowfax) to assign the optimal courier for every order.',
+                'question' => 'How does OneStall Cargo route and dispatch each shipment?',
+                'answer' => 'OneStall Cargo uses an intelligent rule-based dispatch engine that analyzes transit speed, SLA reliability, cost efficiency, and real-time PIN code coverage across our nationwide hub and delivery network to route every order along the fastest delivery lane.',
                 'sort_order' => 1,
             ],
             [

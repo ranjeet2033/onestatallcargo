@@ -50,8 +50,8 @@
                         <i class="fa-solid fa-handshake"></i>
                     </div>
                     <div>
-                        <div class="text-xs text-gray-500 font-medium">Network Size</div>
-                        <div class="text-sm font-bold text-brand-navy">15+ Integrated Carriers</div>
+                        <div class="text-xs text-gray-500 font-medium">Coverage Reach</div>
+                        <div class="text-sm font-bold text-brand-navy">29,000+ PIN Codes</div>
                     </div>
                 </div>
                 <div class="absolute -top-4 -right-4 bg-white p-3.5 rounded-xl shadow-lg border border-gray-100 flex items-center gap-3 z-20">

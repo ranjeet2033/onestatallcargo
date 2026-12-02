@@ -16,7 +16,7 @@
     'name' => 'OneStall Cargo RESTful Shipping API',
     'programmingLanguage' => 'REST / JSON',
     'codeRepository' => 'https://onestallcargo.com/docs',
-    'description' => 'Scalable logistics APIs for e-commerce order booking, multi-carrier rate calculation, automated AWB generation, and real-time tracking webhooks.'
+    'description' => 'Scalable logistics APIs for e-commerce order booking, instant shipping rate calculation, automated AWB generation, and real-time tracking webhooks.'
 ], JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) !!}
 </script>
 <script type="application/ld+json">
@@ -40,7 +40,7 @@
                     Logistics Infrastructure <span class="text-brand-red">Built for Developers</span>
                 </h1>
                 <p class="text-base md:text-lg text-gray-700 mb-8 font-medium leading-relaxed">
-                    Integrate nationwide shipping, real-time rate comparison, AWB generation, and webhook tracking into your application using clean, RESTful APIs.
+                    Integrate nationwide shipping, instant zone rate estimation, AWB generation, and webhook tracking into your application using clean, RESTful APIs.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                     <a href="{{ route('docs') }}" class="px-8 py-3.5 rounded-full bg-brand-red text-white font-bold text-base hover:bg-brand-redHover transition shadow-md shadow-red-500/20">

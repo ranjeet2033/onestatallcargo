@@ -1,7 +1,7 @@
 @extends('layouts.public')
-@section('title', 'About OneStall Cargo | Tech-Driven Logistics Infrastructure')
-@section('meta_description', 'Learn about OneStall Cargo (Anyurva Ayurveda Pvt. Ltd.), powering 10,000+ businesses with automated multi-courier shipping, transparent pricing, and nationwide hubs.')
-@section('meta_keywords', 'Best Shipping Company in India, Tech-Enabled Logistics Company, Supply Chain Infrastructure India, Anyurva Ayurveda Pvt Ltd')
+@section('title', 'About OneStall Cargo | Technology-Driven eCommerce Logistics Platform')
+@section('meta_description', 'Learn about OneStall Cargo (ANYURVA AYURVEDA PRIVATE LIMITED), a technology-driven eCommerce shipping and logistics platform powering B2C, B2B cargo, international freight, and hyperlocal shipping across 29,000+ PIN codes.')
+@section('meta_keywords', 'About OneStall Cargo, eCommerce Shipping Platform India, Tech-Driven Logistics Infrastructure, Anyurva Ayurveda Private Limited')
 
 @section('breadcrumbs')
     <span class="text-gray-400">/</span>
@@ -36,7 +36,7 @@
             Pioneering Next-Gen <span class="text-brand-red">Logistics Infrastructure</span> in India
         </h1>
         <p class="text-base md:text-lg text-gray-700 mb-8 font-medium leading-relaxed">
-            OneStall Cargo empowers 10,000+ e-commerce brands, sellers, and corporate enterprises with automated courier allocation, transparent pricing, 1-2 day COD remittance, and seamless nationwide logistics.
+            OneStall Cargo is a technology-driven eCommerce shipping and logistics platform operated by <strong>ANYURVA AYURVEDA PRIVATE LIMITED</strong>, empowering online sellers, D2C brands, retailers, and businesses with B2C deliveries, B2B cargo, international freight, and hyperlocal shipping across 29,000+ PIN codes.
         </p>
         <div class="flex justify-center gap-4">
             <a href="{{ route('register') }}" class="px-8 py-3.5 rounded-full bg-brand-red text-white font-bold text-base hover:bg-brand-redHover transition shadow-md shadow-red-500/20">
@@ -62,8 +62,8 @@
                 <div class="text-xs md:text-sm text-gray-300">Pin Codes Covered</div>
             </div>
             <div>
-                <div class="text-2xl md:text-3xl font-black text-brand-red">15+</div>
-                <div class="text-xs md:text-sm text-gray-300">Integrated Courier Partners</div>
+                <div class="text-2xl md:text-3xl font-black text-brand-red">Pan-India</div>
+                <div class="text-xs md:text-sm text-gray-300">Hub &amp; Linehaul Infrastructure</div>
             </div>
             <div>
                 <div class="text-2xl md:text-3xl font-black text-white">50M+</div>
@@ -110,7 +110,7 @@
                 Driven by Core Values
             </h2>
             <p class="text-base text-gray-600">
-                The principles that guide our product engineering, carrier partnerships, and customer support.
+                The principles that guide our product engineering, logistics operations, and customer support.
             </p>
         </div>
 
@@ -144,7 +144,7 @@
                     <i class="fa-solid fa-map-location-dot"></i>
                 </div>
                 <h3 class="text-lg font-bold text-gray-900 mb-2">Nationwide Scale</h3>
-                <p class="text-xs text-gray-600 leading-relaxed">Connecting tier-1 metros to remote regional pin codes with 15+ carrier networks.</p>
+                <p class="text-xs text-gray-600 leading-relaxed">Connecting tier-1 metros to remote regional PIN codes across 29,000+ delivery zones in India.</p>
             </div>
         </div>
     </div>

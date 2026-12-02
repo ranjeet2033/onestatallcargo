@@ -1,7 +1,7 @@
 @extends('layouts.public')
-@section('title', 'Shipping Cost Calculator | Compare Courier Rates India | OneStall')
-@section('meta_description', 'Calculate shipping rates in seconds with India\'s premier tech-enabled courier and logistics platform. Compare courier charges across top 15+ delivery partners with zero hidden fees.')
-@section('meta_keywords', 'Courier and Logistics Platform India, Courier Rate Calculator, Compare Courier Rates, Shipping Cost Calculator India, Cheap Courier Charges')
+@section('title', 'Shipping Rate Calculator | Domestic & B2B Cargo Pricing | OneStall Cargo')
+@section('meta_description', 'Calculate B2C parcel, B2B cargo, and express shipping rates in seconds on OneStall Cargo. Transparent zone-based pricing across 29,000+ Indian PIN codes with zero hidden fees.')
+@section('meta_keywords', 'Shipping Rate Calculator India, eCommerce Shipping Rates, B2B Freight Charges, Domestic Parcel Pricing, OneStall Cargo Rates')
 
 @section('breadcrumbs')
     <span class="text-gray-400">/</span>
@@ -13,10 +13,10 @@
 {!! json_encode([
     '@'.'context' => 'https://schema.org',
     '@type' => 'WebApplication',
-    'name' => 'OneStall Courier Shipping Cost Calculator',
+    'name' => 'OneStall Shipping Rate Calculator',
     'applicationCategory' => 'BusinessApplication',
     'operatingSystem' => 'All',
-    'description' => 'Real-time multi-courier shipping price calculator and rate comparison tool for eCommerce merchants in India.',
+    'description' => 'Real-time B2C parcel, B2B cargo, and express shipping price calculator for eCommerce businesses in India.',
     'offers' => [
         '@type' => 'Offer',
         'price' => '0',
@@ -40,7 +40,7 @@
                 <span class="text-[#d80032]">Calculate</span> Shipping<br>Rates in Seconds
             </h1>
             <p class="text-base md:text-lg text-gray-600 mb-6 font-medium max-w-lg mx-auto md:mx-0 leading-relaxed">
-                Stop guessing your delivery cost. Instantly compare courier prices and choose what works best for your business.
+                Stop guessing your delivery cost. Instantly estimate parcel and cargo charges across express and surface delivery modes.
             </p>
             <a href="#calculator" class="inline-block px-8 py-3.5 rounded-full bg-[#d80032] text-white font-bold text-sm hover:bg-[#b00028] transition shadow-md">
                 Calculate Now
@@ -50,7 +50,7 @@
             <!-- Clean, professional image presentation -->
             <picture>
                 <source srcset="{{ asset('images/pricing_hero.webp') }}" type="image/webp">
-                <img src="/images/pricing_hero.jpg" alt="Compare Courier Shipping Charges India" width="450" height="350" class="rounded-2xl shadow-xl w-full max-w-md object-cover h-[350px]">
+                <img src="/images/pricing_hero.jpg" alt="OneStall Cargo Shipping Rate Calculator India" width="450" height="350" class="rounded-2xl shadow-xl w-full max-w-md object-cover h-[350px]">
             </picture>
         </div>
     </div>
@@ -256,8 +256,8 @@
         </div>
         <div class="flex-1 space-y-8">
             <div>
-                <h4 class="text-lg font-bold text-[#0a1930] mb-1">See real-time rates across couriers</h4>
-                <p class="text-sm text-gray-600">Instantly compare prices from top couriers directly on a single dashboard.</p>
+                <h4 class="text-lg font-bold text-[#0a1930] mb-1">Instant transparent zone pricing</h4>
+                <p class="text-sm text-gray-600">View real-time Express, Surface, and B2B Cargo rates directly on a single dashboard.</p>
             </div>
             <div>
                 <h4 class="text-lg font-bold text-[#0a1930] mb-1">Avoid RTOs with smarter decisions</h4>
@@ -268,8 +268,8 @@
                 <p class="text-sm text-gray-600">Calculate the accurate rate depending on your parcel's volumetric weight seamlessly.</p>
             </div>
             <div>
-                <h4 class="text-lg font-bold text-[#0a1930] mb-1">Choose the best courier option</h4>
-                <p class="text-sm text-gray-600">Know which courier is the most economical and fastest before booking an order.</p>
+                <h4 class="text-lg font-bold text-[#0a1930] mb-1">Select the ideal shipping mode</h4>
+                <p class="text-sm text-gray-600">Know exact delivery timelines and freight charges before dispatching an order.</p>
             </div>
         </div>
     </div>

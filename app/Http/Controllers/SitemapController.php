@@ -24,70 +24,69 @@ class SitemapController extends Controller
         $baseUrl = 'https://onestallcargo.com';
         $entries = $this->seoService->getSitemapEntries();
         $urls = [];
+        $seenLocs = [];
+
+        $addUrl = function (string $loc, string $lastmod, string $changefreq, string $priority) use (&$urls, &$seenLocs) {
+            $normalized = rtrim($loc, '/');
+            if ($normalized === '') {
+                $normalized = 'https://onestallcargo.com';
+            }
+            if (isset($seenLocs[$normalized])) {
+                return;
+            }
+            $seenLocs[$normalized] = true;
+            $urls[] = [
+                'loc' => $normalized,
+                'lastmod' => $lastmod,
+                'changefreq' => $changefreq,
+                'priority' => $priority,
+            ];
+        };
 
         foreach ($entries as $key => $meta) {
-            // Determine URL from route name or path
             if ($key === 'home') {
                 $loc = $baseUrl;
             } elseif (Route::has($key)) {
                 $loc = route($key);
             } else {
-                $loc = $baseUrl . '/' . ltrim($key, '/');
+                continue;
             }
 
             // Normalise to https://onestallcargo.com
-            $loc = preg_replace('#^http://[^/]+#', $baseUrl, $loc);
+            $loc = preg_replace('#^https?://[^/]+#', $baseUrl, $loc);
 
-            $urls[] = [
-                'loc' => $loc,
-                'lastmod' => date('Y-m-d'),
-                'changefreq' => $meta['changefreq'] ?? 'weekly',
-                'priority' => number_format((float)($meta['priority'] ?? 0.7), 1, '.', ''),
-            ];
+            $addUrl(
+                $loc,
+                date('Y-m-d'),
+                $meta['changefreq'] ?? 'weekly',
+                number_format((float)($meta['priority'] ?? 0.7), 1, '.', '')
+            );
         }
 
-        // Add verified location pages
+        // Add verified location pages (deduplicated)
         $locations = ['delhi-ncr', 'lucknow-up'];
         foreach ($locations as $locSlug) {
-            $urls[] = [
-                'loc' => $baseUrl . '/locations/' . $locSlug,
-                'lastmod' => date('Y-m-d'),
-                'changefreq' => 'weekly',
-                'priority' => '0.8',
-            ];
+            $addUrl($baseUrl . '/locations/' . $locSlug, date('Y-m-d'), 'weekly', '0.8');
         }
 
-        // Add serviceability check page
-        $urls[] = [
-            'loc' => $baseUrl . '/serviceability',
-            'lastmod' => date('Y-m-d'),
-            'changefreq' => 'weekly',
-            'priority' => '0.8',
-        ];
-
-        // Add Blog index
-        $urls[] = [
-            'loc' => $baseUrl . '/blog',
-            'lastmod' => date('Y-m-d'),
-            'changefreq' => 'daily',
-            'priority' => '0.9',
-        ];
+        // Add serviceability check & blog index (deduplicated)
+        $addUrl($baseUrl . '/serviceability', date('Y-m-d'), 'weekly', '0.8');
+        $addUrl($baseUrl . '/blog', date('Y-m-d'), 'daily', '0.9');
 
         // Add dynamic blog posts if model exists and table exists
         try {
             if (class_exists(\App\Models\BlogPost::class) && \Illuminate\Support\Facades\Schema::hasTable('blog_posts')) {
                 $posts = \App\Models\BlogPost::where('is_published', true)->get();
                 foreach ($posts as $post) {
-                    $urls[] = [
-                        'loc' => $baseUrl . '/blog/' . $post->slug,
-                        'lastmod' => $post->updated_at ? $post->updated_at->format('Y-m-d') : date('Y-m-d'),
-                        'changefreq' => 'monthly',
-                        'priority' => '0.8',
-                    ];
+                    $addUrl(
+                        $baseUrl . '/blog/' . $post->slug,
+                        $post->updated_at ? $post->updated_at->format('Y-m-d') : date('Y-m-d'),
+                        'monthly',
+                        '0.8'
+                    );
                 }
             }
         } catch (\Throwable $e) {
-            // Silently fall back to core static URLs if blog table is not yet migrated
             \Illuminate\Support\Facades\Log::warning('Sitemap dynamic blog query skipped: ' . $e->getMessage());
         }
 
